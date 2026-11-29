@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Local visual prototype for the IGETALIBAR storefront redesign." />
+    <title>IGETALIBAR Visual Prototype</title>
+    <link rel="icon" href="assets/iget-one.webp" />
+    <link rel="preload" href="assets/hero-lineup.png" as="image" />
+    <link rel="stylesheet" href="styles-v2.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="announcement" role="region" aria-label="Current offer">
+      <span>Free shipping on 3+ eligible retail devices</span>
+      <span>AU local stock / Ends 31 December</span>
+    </div>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <button class="menu-button" type="button" aria-controls="mobile-menu" aria-expanded="false">Menu</button>
+        <a class="wordmark" href="#top" aria-label="IGETALIBAR home">
+          <span>IGET</span><strong>ALIBAR</strong><small>AU</small>
+        </a>
+        <nav class="desktop-nav" aria-label="Primary navigation">
+          <a href="#products">Shop</a>
+          <a href="#brands">Brands</a>
+          <a href="#shipping-offer">3+ Shipping Deal</a>
+          <a href="#wholesale">Wholesale</a>
+          <a href="#support">Support</a>
+        </nav>
+        <div class="header-actions">
+          <button class="text-action" type="button" data-open-search>Search</button>
+          <button class="cart-button" type="button" data-open-cart>Cart <span class="cart-count" aria-live="polite">0</span></button>
+        </div>
+      </div>
+      <nav class="mobile-nav" id="mobile-menu" aria-label="Mobile navigation" hidden>
+        <a href="#products">Shop all products</a>
+        <a href="#brands">Browse brands</a>
+        <a href="#shipping-offer">3+ shipping deal</a>
+        <a href="#wholesale">30-unit wholesale</a>
+        <a href="#support">Support</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top" data-iga-module="hero">
+        <div class="hero-media">
+          <img class="hero-background" src="assets/hero-lineup.png" alt="IGET, IGET BAR PRO and ALIBARBAR devices on a dark studio stage" width="1672" height="941" fetchpriority="high" />
+        </div>
+        <div class="hero-inner">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">AU local stock / Retail + wholesale</p>
+            <h1>Find your next device.</h1>
+            <p class="hero-subcopy">Shop IGET, ALIBARBAR, SWIX and TEQ. Free shipping on 3+ eligible devices.</p>
+            <div class="hero-actions">
+              <a class="button button-accent" href="#products">Shop retail</a>
+              <a class="button button-ghost" href="#wholesale">Wholesale</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="proof-strip" aria-label="Store benefits">
+        <div class="proof-item"><strong>AU local stock</strong><span>Clearly labelled products</span></div>
+        <div class="proof-item"><strong>Free shipping on 3+</strong><span>Eligible retail devices</span></div>
+        <div class="proof-item"><strong>Tracked delivery</strong><span>Follow every dispatch</span></div>
+        <div class="proof-item"><strong>21+ only</strong><span>Age-restricted shopping</span></div>
+      </section>
+
+      <section class="brand-section section-shell" id="brands" data-iga-module="categories">
+        <header class="section-heading reveal">
+          <h2>Choose the range. Then the flavour.</h2>
+          <p>Compare the current devices before opening the full flavour list.</p>
+        </header>
+        <div class="brand-rail" aria-label="Product ranges">
+          <a class="brand-tile brand-tile-wide reveal" href="#products" data-filter-link="alibarbar">
+            <img src="assets/alibarbar-9000.jpg" alt="ALIBARBAR 9000 device" width="600" height="600" loading="lazy" />
+            <span><strong>ALIBARBAR</strong><small>9000 / 12000 / 13000</small></span>
+          </a>
+          <a class="brand-tile reveal" href="#products" data-filter-link="iget">
+            <img src="assets/iget-one.webp" alt="IGET ONE 12000 device" width="2000" height="2000" loading="lazy" />
+            <span><strong>IGET ONE</strong><small>12000 puffs</small></span>
+          </a>
+          <a class="brand-tile reveal" href="#products" data-filter-link="iget">
+            <img src="assets/iget-bar-pro.webp" alt="IGET BAR PRO device" width="2000" height="2000" loading="lazy" />
+            <span><strong>BAR PRO</strong><small>10000 puffs</small></span>
+          </a>
+          <a class="brand-tile reveal" href="#products" data-filter-link="swix">
+            <img src="assets/swix-9000.png" alt="SWIX 9000 device" width="800" height="800" loading="lazy" />
+            <span><strong>SWIX</strong><small>9000 puffs</small></span>
+          </a>
+          <a class="brand-tile reveal" href="#products" data-filter-link="teq">
+            <img src="assets/teq-12000.jpg" alt="TEQ 12000 device" width="1000" height="1000" loading="lazy" />
+            <span><strong>TEQ</strong><small>12000 puffs</small></span>
+          </a>
+        </div>
+      </section>
+
+      <section class="products-section section-shell" id="products" data-iga-module="products">
+        <header class="products-header reveal">
+          <div><h2>Current favourites.</h2><p>Local-stock devices with clear pricing and flavour selection.</p></div>
+          <a class="text-link" href="#all-products">View all products</a>
+        </header>
+        <div class="product-filters" role="group" aria-label="Filter products by brand">
+          <button class="filter-button is-active" type="button" data-filter="all">All</button>
+          <button class="filter-button" type="button" data-filter="alibarbar">ALIBARBAR</button>
+          <button class="filter-button" type="button" data-filter="iget">IGET</button>
+          <button class="filter-button" type="button" data-filter="swix">SWIX</button>
+          <button class="filter-button" type="button" data-filter="teq">TEQ</button>
+        </div>
+        <div class="product-grid" id="product-grid" aria-live="polite"></div>
+        <p class="empty-state" id="empty-state" hidden>No products match this filter.</p>
+        <noscript><p class="empty-state">Enable JavaScript to view the interactive product prototype.</p></noscript>
+      </section>
+
+      <section class="shipping-offer section-shell" id="shipping-offer" data-iga-module="shipping-offer">
+        <div class="shipping-badge" aria-label="Free shipping on 3 or more eligible devices">
+          <strong>3+</strong>
+          <span>eligible devices</span>
+        </div>
+        <div class="shipping-copy reveal">
+          <h2>Buy 3. Get free shipping.</h2>
+          <p>Mix any 3 eligible retail devices. Free shipping is applied automatically at checkout.</p>
+          <a class="button button-dark" href="#products">Shop eligible devices</a>
+        </div>
+        <div class="shipping-details">
+          <div><strong>Mix eligible devices</strong><span>Choose across the available retail ranges.</span></div>
+          <div><strong>No code needed</strong><span>Applied at checkout. Offer ends 31 December.</span></div>
+        </div>
+      </section>
+
+      <section class="wholesale wholesale-shop section-shell" id="wholesale" data-iga-module="wholesale">
+        <div class="wholesale-shop-shell">
+          <header class="wholesale-shop-header reveal">
+            <div>
+              <p class="eyebrow">Wholesale / Mix &amp; match</p>
+              <h2>Build your 30-unit wholesale order.</h2>
+              <p>Choose a product range, then mix the available flavours. Every unit price is shown before you start.</p>
+            </div>
+            <div class="wholesale-terms" aria-label="Wholesale order terms">
+              <strong>30-unit minimum</strong>
+              <span>Mix available flavours</span>
+              <span>Wholesale support included</span>
+            </div>
+          </header>
+
+          <div class="wholesale-product-grid" id="wholesale-prices">
+            <article class="wholesale-product-card reveal" data-wholesale-handle="ALIBARBAR-30">
+              <div class="wholesale-product-media">
+                <img src="assets/alibarbar-9000.jpg" alt="ALIBARBAR 9000 wholesale bundle" width="600" height="600" loading="lazy" />
+                <span class="wholesale-minimum">Minimum 30 units</span>
+              </div>
+              <div class="wholesale-product-body">
+                <p class="wholesale-product-brand">ALIBARBAR / Wholesale</p>
+                <h3>ALIBARBAR 9000 Puffs</h3>
+                <p class="wholesale-product-note">Mix available flavours</p>
+                <div class="wholesale-product-bottom">
+                  <span class="wholesale-unit-price"><small>Wholesale price</small><strong>A$39.99 <em>/ unit</em></strong></span>
+                  <button class="wholesale-product-cta" type="button" data-wholesale-product="ALIBARBAR 9000">Choose bundle</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="wholesale-product-card reveal" data-wholesale-handle="IGET-BAR-PRO-30">
+              <div class="wholesale-product-media">
+                <img src="assets/iget-bar-pro.webp" alt="IGET BAR PRO wholesale bundle" width="2000" height="2000" loading="lazy" />
+                <span class="wholesale-minimum">Minimum 30 units</span>
+              </div>
+              <div class="wholesale-product-body">
+                <p class="wholesale-product-brand">IGET / Wholesale</p>
+                <h3>IGET BAR PRO 10000 Puffs</h3>
+                <p class="wholesale-product-note">Mix available flavours</p>
+                <div class="wholesale-product-bottom">
+                  <span class="wholesale-unit-price"><small>Wholesale price</small><strong>A$39.99 <em>/ unit</em></strong></span>
+                  <button class="wholesale-product-cta" type="button" data-wholesale-product="IGET BAR PRO">Choose bundle</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="wholesale-product-card reveal" data-wholesale-handle="IGET-5">
+              <div class="wholesale-product-media">
+                <img src="assets/iget-one.webp" alt="IGET ONE wholesale bundle" width="2000" height="2000" loading="lazy" />
+                <span class="wholesale-minimum">Minimum 30 units</span>
+              </div>
+              <div class="wholesale-product-body">
+                <p class="wholesale-product-brand">IGET / Wholesale</p>
+                <h3>IGET ONE 12000 Puffs</h3>
+                <p class="wholesale-product-note">Mix available flavours</p>
+                <div class="wholesale-product-bottom">
+                  <span class="wholesale-unit-price"><small>Wholesale price</small><strong>A$57.99 <em>/ unit</em></strong></span>
+                  <button class="wholesale-product-cta" type="button" data-wholesale-product="IGET ONE">Choose bundle</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="wholesale-product-card reveal" data-wholesale-handle="SWIX-30">
+              <div class="wholesale-product-media">
+                <img src="assets/swix-9000.png" alt="SWIX 9000 wholesale bundle" width="800" height="800" loading="lazy" />
+                <span class="wholesale-minimum">Minimum 30 units</span>
+              </div>
+              <div class="wholesale-product-body">
+                <p class="wholesale-product-brand">SWIX / Wholesale</p>
+                <h3>SWIX 9000 Puffs</h3>
+                <p class="wholesale-product-note">Mix available flavours</p>
+                <div class="wholesale-product-bottom">
+                  <span class="wholesale-unit-price"><small>Wholesale price</small><strong>A$37.99 <em>/ unit</em></strong></span>
+                  <button class="wholesale-product-cta" type="button" data-wholesale-product="SWIX 9000">Choose bundle</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="confidence section-shell" id="confidence" data-iga-module="confidence">
+        <header class="section-heading reveal"><h2>What you need before checkout.</h2><p>Stock, delivery and support information stays close to the products.</p></header>
+        <div class="confidence-grid">
+          <article class="confidence-lead reveal">
+            <img class="confidence-lead-image" src="assets/hero-lineup.png" alt="IGET, IGET BAR PRO and ALIBARBAR devices available from Australian local stock" width="1672" height="941" loading="lazy" />
+            <div class="confidence-lead-copy"><strong>Local stock labels</strong><p>See which products are marked for Australian local fulfilment before choosing a flavour.</p></div>
+          </article>
+          <div class="confidence-stack">
+            <article class="confidence-item reveal"><strong>Tracked delivery</strong><p>Follow your order after dispatch.</p></article>
+            <article class="confidence-item reveal"><strong>Real support</strong><p>Get help with retail, shipping and bulk orders.</p></article>
+            <article class="confidence-item reveal"><strong>Secure checkout</strong><p>Complete your order through a protected checkout.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="review-faq section-shell" id="support" data-iga-module="faq">
+        <div class="reviews reveal">
+          <h2>Why customers come back.</h2>
+          <figure><blockquote>“Great communication as always and better price than most. My only go-to vape store.”</blockquote><figcaption>Verified customer review</figcaption></figure>
+          <figure><blockquote>“Delivery was faster than expected. The device was light, smooth and easy to carry.”</blockquote><figcaption>Verified customer review</figcaption></figure>
+        </div>
+        <div class="faq reveal">
+          <h2>Before you order.</h2>
+          <details open><summary>When does free shipping apply?</summary><p>It applies when the cart contains 3 or more eligible retail devices.</p></details>
+          <details><summary>Where does my order ship from?</summary><p>Eligible products are marked “AU Local Stock” on the product page.</p></details>
+          <details><summary>Can I mix flavours?</summary><p>Products marked “Mix and Match” let you combine available flavours.</p></details>
+          <details><summary>How does wholesale work?</summary><p>Choose a wholesale product, meet its displayed minimum, then build the flavour quantities.</p></details>
+        </div>
+      </section>
+
+      <section class="closing-cta section-shell" id="all-products">
+        <h2>Ready to browse?</h2><p>Go straight to the full range.</p><a class="button button-accent" href="#products">Shop all products</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-brand"><a class="wordmark wordmark-footer" href="#top"><span>IGET</span><strong>ALIBAR</strong><small>AU</small></a><p>Product information, local stock and wholesale options in one place.</p></div>
+        <div class="footer-column"><strong>Shop</strong><a href="#products">All products</a><a href="#brands">Brands</a><a href="#wholesale">Wholesale</a></div>
+        <div class="footer-column"><strong>Orders</strong><a href="#support">Track order</a><a href="#support">Shipping</a><a href="#support">Returns</a></div>
+        <div class="footer-column"><strong>Company</strong><a href="#support">About</a><a href="#support">Contact</a><a href="#support">Terms</a></div>
+      </div>
+      <div class="footer-bottom"><span>For adults 21+ only. Availability is subject to local laws.</span><span>© 2026 IGETALIBAR. All rights reserved.</span></div>
+    </footer>
+
+    <dialog class="quick-view" id="quick-view" aria-labelledby="quick-view-title">
+      <form method="dialog" class="quick-view-panel">
+        <button class="dialog-close" value="cancel" aria-label="Close quick view">Close</button>
+        <div class="quick-view-image"><img id="quick-view-image" src="assets/iget-one.webp" alt="" /></div>
+        <div class="quick-view-content">
+          <p class="quick-view-brand" id="quick-view-brand"></p><h2 id="quick-view-title">Choose a flavour</h2><p class="quick-view-price" id="quick-view-price"></p>
+          <fieldset><legend>Flavour</legend><div class="flavour-options" id="flavour-options"></div></fieldset>
+          <button class="button button-accent quick-add-confirm" type="button">Add to prototype cart</button>
+          <p class="quick-view-note">Prototype interaction only. No order will be placed.</p>
+        </div>
+      </form>
+    </dialog>
+
+    <dialog class="search-dialog" id="search-dialog" aria-labelledby="search-title">
+      <form method="dialog" class="search-panel">
+        <button class="dialog-close" value="cancel" aria-label="Close search">Close</button>
+        <h2 id="search-title">Search the range</h2>
+        <label for="site-search">Product or brand</label>
+        <input id="site-search" type="search" placeholder="Try ALIBARBAR or IGET ONE" autocomplete="off" />
+        <div class="search-results" id="search-results" aria-live="polite"></div>
+      </form>
+    </dialog>
+    <div class="toast" role="status" aria-live="polite" hidden></div>
+  </body>
+</html>
